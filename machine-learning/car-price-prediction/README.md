@@ -12,6 +12,6 @@
 
 На отдельном тесте из 2 000 автомобилей CatBoost показал MAE **76 379 ₽** и R² **0.8722**. Для **14% автомобилей** прогноз превысил фактическую цену более чем на 20%.
 
-**Инструменты:** CatBoost, LightGBM, XGBoost, Optuna, SHAP.
+**Инструменты:** pandas, numpy, sklearn, CatBoost, LightGBM, XGBoost, Optuna, SHAP.
 
 [К списку проектов](../../README.md)
