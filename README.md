@@ -44,6 +44,6 @@
 ## Технологии
 
 - **Языки:** Python, SQL (PostgreSQL).
-- **Анализ и визуализация:** pandas, NumPy, Matplotlib, seaborn.
-- **Машинное обучение:** scikit-learn, CatBoost, LightGBM, XGBoost, imbalanced-learn.
+- **Анализ и визуализация:** pandas, NumPy, Matplotlib, seaborn, sqlalchemy.
+- **Машинное обучение:** scikit-learn, CatBoost, LightGBM, XGBoost, imbalanced-learn, mlxtend.
 - **Подбор гиперпараметров и интерпретация моделей:** Optuna, SHAP.
