@@ -12,6 +12,6 @@
 
 На валидации Brier score снизился с **0.2264 до 0.1305**. На тесте средняя точность по кривой precision–recall (Average Precision) составила **0.3289**, Brier score — **0.1304**.
 
-**Инструменты:** pandas, scikit-learn, matplotlib.
+**Инструменты:** numpy, pandas, scikit-learn, matplotlib, seaborn
 
 [К списку проектов](../../README.md)
